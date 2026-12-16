@@ -27,9 +27,31 @@ To write a Python program that generates **Pascal's Triangle** using numbers. Th
 ---
 
 ## 🧪 Program
-Add Code Here
+```
+n = int(input())
 
+for i in range(n):
+    for j in range(n - i - 1):
+        print(" ", end="")
+
+    num = 1
+    for j in range(i + 1):
+        print(num, end=" ")
+        num = num * (i - j) // (j + 1)
+
+    print()
+```
 ## Sample Output
+```
+Input:
+5
 
+Output:
+    1
+   1 1
+  1 2 1
+ 1 3 3 1
+1 4 6 4 1
+```
 ## Result
-
+Thus, the Python program to generate Pascal's Triangle using loops and the binomial coefficient formula was successfully executed.
